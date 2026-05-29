@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Multiservicios JM</title>
+  <style>
+    :root {
+      --primary: #2b66e6;   /* Azul moderno */
+      --secondary: #f9fafb; /* Fondo claro */
+      --text: #111827;      /* Texto oscuro */
+      --accent: #10b981;    /* Verde para botones */
+    }
+
+    body {
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      margin: 0;
+      background-color: var(--secondary);
+      color: var(--text);
+    }
+
+    /* Header */
+    header {
+      background: var(--primary);
+      color: white;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    /* Hero */
+    section.hero {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    section.hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    section.hero p {
+      font-size: 1.1rem;
+      color: #4b5563;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      background: var(--accent);
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #059669;
+    }
+
+    /* Services */
+    .services {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      padding: 40px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      width: 280px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+      transition: transform 0.2s, box-shadow 0.2s;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+    }
+
+    .card-img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: var(--primary);
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #4b5563;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+    /* Chat estilo Copilot */
+    .chatbox {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      width: 350px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      font-size: 14px;
+    }
+
+    .chatbox-header {
+      background: var(--primary);
+      color: white;
+      padding: 12px;
+      font-weight: 600;
+    }
+
+    .chatbox-messages {
+      flex: 1;
+      padding: 12px;
+      overflow-y: auto;
+      background: var(--secondary);
+    }
+
+    .chatbox-messages p {
+      margin: 8px 0;
+    }
+
+    .chatbox-input {
+      display: flex;
+      border-top: 1px solid #e5e7eb;
+    }
+
+    .chatbox-input input {
+      flex: 1;
+      border: none;
+      padding: 12px;
+      font-size: 14px;
+    }
+
+    .chatbox-input button {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 12px 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Multiservicios JM</h1>
+    <nav>
+      <a href="#">Inicio</a>
+      <a  href="#services">Servicios</a>
+      <a href="#">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+  <h2>Multiservicios JM</h2>
+  <p>Ofrecemos mantenimiento preventivo y correctivo para hogares y empresas.</p>
+  <button class="btn">Solicitar servicio</button>
+
+  <!-- Banner con mapa satelital estilo UI -->
+  <div style="margin-top:30px; border-radius:16px; overflow:hidden; box-shadow:0 6px 16px rgba(0,0,0,0.1);">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3930.015303726222!2d-80.357!3d8.445!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f9f9d6f6f6f6f%3A0x123456789abcdef!2sPenonomé%2C%20Panamá!5e0!3m2!1ses!2s!4v1710000000000!5m2!1ses!2s" 
+      width="85%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+    </iframe>
+  </div>
+</section>
+
+  <!-- Services -->
+  <section class="services">
+    <div class="card">
+      <img src="https://th.bing.com/th/id/OIP.4g5SvVfIuDBuLHIXbimgPQHaHa?w=166&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" 
+           alt="Reparación de Aires" class="card-img">
+      <h3>Reparación de Aires</h3>
+      <p>Mantenimiento y reparación de aires acondicionados para tu hogar o empresa.</p>
+    </div>
+
+    <div class="card" id="services">
+      <img src="https://img.freepik.com/vector-premium/icono-lavadora_933463-102159.jpg" 
+           alt="Reparación de Lavadoras" class="card-img">
+      <h3>Reparación de Lavadoras</h3>
+      <p>Soluciones rápidas y confiables para lavadoras de todas las marcas.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.yz-sITxqMIioCFCa6JK2cQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" 
+           alt="Electrodomésticos" class="card-img">
+      <h3>Reparación de electrodomésticos</h3>
+      <p>Reparación de neveras, hornos, microondas y más electrodomésticos esenciales.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Muntiservicios JM - Todos los derechos reservados</p>
+  </footer>
+
+  <!-- Chat estilo Copilot -->
+  <div class="chatbox">
+    <div class="chatbox-header">Asistente IA</div>
+    <div class="chatbox-messages" id="messages">
+      <p><b>IA:</b> Hola 👋, ¿quieres agendar un servicio?</p>
+    </div>
+    <div class="chatbox-input">
+      <input type="text" id="userInput" placeholder="Escribe tu mensaje...">
+      <button onclick="sendMessage()">➤</button>
+    </div>
+  </div>
+
+  <script>
+    function sendMessage() {
+      const input = document.getElementById("userInput");
+      const messages = document.getElementById("messages");
+      const userText = input.value.trim();
+      if(userText !== "") {
+        messages.innerHTML += "<p><b>Tú:</b> " + userText + "</p>";
+        if(userText.toLowerCase().includes("agendar")) {
+          messages.innerHTML += "<p><b>IA:</b> Perfecto, dime la fecha y el servicio que necesitas.</p>";
+        } else {
+          messages.innerHTML += "<p><b>IA:</b> Entendido, ¿quieres que te ayude a programar un servicio?</p>";
+        }
+        input.value = "";
+        messages.scrollTop = messages.scrollHeight;
+      }
+    }
+  </script>
+</body>
+</html>
+
+
+
